@@ -1,0 +1,23 @@
+# 源码与归档：本项目不分发 PbootCMS 源码
+*.zip
+*.tar.gz
+PbootCMS-*/
+pboot141/
+
+# 靶场运行时数据（含数据库文件，禁止提交）
+data/
+runtime/
+config/config.php
+
+# 日志与临时文件
+*.log
+verify_logs/
+*.bak
+*.orig
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
